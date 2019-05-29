@@ -16,5 +16,11 @@ wir brauchen 3 Winkel:
    1) Flugbahn (zwischen den Planeten)
    2) Orbit (wenn auf Planet)
 
-* Das Schiff startet in einem Orbit um den StartPlanet.
-   Danach muessen sich Flugbahn und Orbit abwechseln
+* Das Schiff startet in einem Orbit um den Startplanet.
+   Danach muessen sich **Flugbahn und Orbit abwechseln** 
+   * Nach jedem Orbit muss eine Flugbahn kommen, das ist klar.
+   * Eine Flugbahn endet auf
+     1) einem Planeten
+     2) ausserhalb des sichtbaren Universums
+        in diesem Fall wird das Schiff auf den letzen Planeten zurueckgesetzt und
+        befindet sich damit wieder in einem Orbit.
