@@ -22,5 +22,5 @@ wir brauchen 3 Winkel:
    * Eine Flugbahn endet auf
      1) einem Planeten
      2) ausserhalb des sichtbaren Universums
-        in diesem Fall wird das Schiff auf den letzen Planeten zurueckgesetzt und
-        befindet sich damit wieder in einem Orbit.
+          in diesem Fall wird das Schiff auf den letzen Planeten zurueckgesetzt und
+          befindet sich damit wieder in einem Orbit.
