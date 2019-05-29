@@ -12,9 +12,9 @@ wir brauchen 3 Winkel:
 
 
 ## Wie funktioniert die Darstellung des Raumschiffs?
-*) das Schiff beschreitet zu jeder Zeit eine Bahn:
+* das Schiff beschreitet zu jeder Zeit eine Bahn:
    1) Flugbahn (zwischen den Planeten)
    2) Orbit (wenn auf Planet)
 
-*) Das Schiff startet in einem Orbit um den StartPlanet.
+* Das Schiff startet in einem Orbit um den StartPlanet.
    Danach muessen sich Flugbahn und Orbit abwechseln
